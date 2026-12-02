@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: dom-field-inspector
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
